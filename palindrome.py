@@ -1,19 +1,16 @@
-def isPalindrome(x):
-    s=str(x)
+def palindrome(str):
+    char = list(str)
 
-    i=0
-    j=len(s)-1
+    first = 0
+    last = len(str)-1
 
-    while i<j:
-        if s[i]!=s[j]:
-            print("This is not palindrome")
-            return False
+    while first < last:
+        if char[first] == char[last]:
+            first += 1
+            last -= 1
 
         else:
-            i+=1
-            j-=1
-
+            return False
     return True
 
-print(isPalindrome("ggdag"))
-
+print(palindrome("naman"))
